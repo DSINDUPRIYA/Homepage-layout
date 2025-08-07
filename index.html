@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>News Homepage</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Latest News</h1>
+  </header>
+
+  <main class="news-grid">
+    <div class="card-1">
+      <img src="images/image 4.jpeg" alt="News 1">
+      <div class="card-content">
+        <h2>Breaking News Headline</h2>
+        <p>four-story building collapsed in N-E Delhi'
+          some people feared trapped under these.
+        </p>
+            <!-- Learn More Button -->
+    <button class="learn-btn" onclick="toggleContent(this)">Learn More</button>
+
+    <!-- Hidden Content -->
+    <div class="learn-content">
+      <p>Breaking news updates:
+        In India, a goods train derailed in Lakhanpur of Kathua district, Jammu and Kashmir. 
+        Meanwhile, tensions escalated between Shashi Tharoor and the Congress party over his CM aspirations in Kerala.
+         The party emphasized its internal process for selecting a CM candidate, downplaying Tharoor's chances.
+          Additionally, the Supreme Court upheld the constitutional validity of the Election Commission's decision to conduct a Special
+           Intensive Revision of electoral rolls in Bihar.
+          - Train Derailed: A goods train derailed in Lakhanpur of Kathua district, Jammu and Kashmir.
+- Congress Leadership: Tensions escalated between Shashi Tharoor and the Congress party over his CM aspirations in Kerala, with the party emphasizing its internal process for selecting a CM candidate.
+- Supreme Court Ruling: The Supreme Court upheld the constitutional validity of the Election Commission's decision to conduct a Special Intensive Revision of electoral rolls in Bihar.
+- Building Collapse: A 3-4 story building collapsed in Delhi's Seelampur area, with 3 people rescued and 4 still trapped under the debris. Rescue operations are ongoing.
+- PM Modi's Appointment Letters: Prime Minister Narendra Modi distributed appointment letters to over 51,000 youth in various government departments across the country as part of the 16th 'Rozgar Mela'</p>
+      
+    </div>
+  </div>
+
+  <script>
+    function toggleContent(button) {
+      const content = button.nextElementSibling;
+      content.classList.toggle("show");
+
+      // Change button text
+      if (content.classList.contains("show")) {
+        button.textContent = "Show Less";
+      } else {
+        button.textContent = "Learn More";
+      }
+    }
+  </script>
+
+
+      </div>
+    </div>
+    <div class="card-2">
+      <img src="images/image 2.jpeg" alt="News 2">
+      <div class="card-content">
+        <h2>World News Update</h2>
+        <p>A goods train derailed in Lakhanpur, Kathua district,
+           Jammu and Kashmir.</p>
+           <!-- Learn More Button -->
+    <button class="learn-btn" onclick="toggleContent(this)">Learn More</button>
+
+    <!-- Hidden Content -->
+    <div class="learn-content">
+      <p> world news updates:
+        Microsoft cut 15,000 jobs and urged remaining employees to invest in AI skills. 
+        Elon Musk's xAI unveiled Grok 4, a new AI model. In sports, Jannik Sinner breezed past Novak Djokovic in straight sets to enter
+         the Wimbledon final. 
+        Jasprit Bumrah achieved a massive record at Lord's with a five-wicket haul against England
+       Microsoft Layoffs: Microsoft cut 15,000 jobs and urged remaining employees to invest in AI skills.
+- New AI Model: Elon Musk's xAI unveiled Grok 4, a new AI model.
+- Sports News: Jannik Sinner breezed past Novak Djokovic in straight sets to enter the Wimbledon final, 
+while Jasprit Bumrah achieved a massive record at Lord's with a five-wicket haul against England</p>
+      
+    </div>
+  </div>
+
+  <script>
+    function toggleContent(button) {
+      const content = button.nextElementSibling;
+      content.classList.toggle("show");
+
+      // Change button text
+      if (content.classList.contains("show")) {
+        button.textContent = "Show Less";
+      } else {
+        button.textContent = "Learn More";
+      }
+    }
+  </script>
+            
+      </div>
+    </div>
+    <div class="card-3">
+      <img src="images/image 3.jpeg" alt="News 3">
+      <div class="card-content">
+        <h2>Tech News Update</h2>
+        <p>Additionally, Samsung's Galaxy S26 Ultra is expected to feature 
+        a 200-megapixel Sony camera sensor.</p>
+          <!-- Learn More Button -->
+    <button class="learn-btn" onclick="toggleContent(this)">Learn More</button>
+
+    <!-- Hidden Content -->
+    <div class="learn-content">
+      <p>Tech news updates:
+Microsoft recently cut 15,000 jobs, urging remaining employees to invest in AI skills, with Indeed and Glassdoor impacted,
+ losing 1,300 jobs amid AI integration. Elon Musk's xAI unveiled Grok 4, a new AI model, and Grok 4 Heavy, a premium model priced at $300.
+ IBM launched its Power11 data center chips and servers, enhancing power efficiency and simplifying AI deployment.
+
+ Microsoft Layoffs: Microsoft cut 15,000 jobs and urged remaining employees to invest in AI skills. Indeed and Glassdoor will also be impacted, with 1,300 jobs lost amid AI integration.
+- Elon Musk's xAI: Elon Musk unveiled Grok 4, a new AI model, and Grok 4 Heavy, a premium model priced at $300. Grok 4 is reportedly the smartest AI model yet.
+- IBM's Power11 Chips: IBM launched its Power11 data center chips and servers, enhancing power efficiency and simplifying AI deployment ¹ ².
+
+Gadgets and Smartphones
+- Samsung Galaxy S26 Ultra: Expected to feature a 200-megapixel Sony camera sensor and a new Snapdragon chipset.
+- Samsung Galaxy Unpacked 2025: Samsung announced the Galaxy Z Fold 7, Flip 7, and Watch 8, with the Galaxy S26 lineup possibly skipping the Plus model in favor of the Edge model.
+- Motorola Razr 60 Ultra: A new foldable phone with impressive specs.
+
+AI and Emerging Tech
+- Google's AI-Designed Drugs: Google prepares to test AI-designed drugs on people for the first time, potentially changing healthcare.
+- BioEmu: Satya Nadella announced BioEmu, Microsoft's AI model to fast-track drug discovery.
+- AI in Smartphones: Apple plans to train AI using on-device data without accessing personal content or emails</p>
+      
+    </div>
+  </div>
+
+  <script>
+    function toggleContent(button) {
+      const content = button.nextElementSibling;
+      content.classList.toggle("show");
+
+      // Change button text
+      if (content.classList.contains("show")) {
+        button.textContent = "Show Less";
+      } else {
+        button.textContent = "Learn More";
+      }
+    }
+  </script>
+      </div>
+      </div>
+    <div class="card-4">
+      <img src="images/image 5.jpeg" alt="News 4">
+      <div class="card-content">
+        <h2>Sports News Update</h2>
+        <p>Jannik Sinner breezed past Novak Djokovic in 
+          straight sets to enter the Wimbledon final.</p>
+          <!-- Learn More Button -->
+    <button class="learn-btn" onclick="toggleContent(this)">Learn More</button>
+
+    <!-- Hidden Content -->
+    <div class="learn-content">
+      <p>sports news:
+
+Cricket
+- India vs England: Jasprit Bumrah picked up his 15th Test five-wicket haul, breaking Kapil Dev's record for most Test five-wicket hauls by an Indian bowler in overseas Tests. Joe Root scored his 37th Test hundred, and England ended the second day of the third Test at Lord's with India trailing by 242 runs.
+- T20 World Cup: Italy qualified for the T20 World Cup for the first time, joining Netherlands. Jersey fell short of qualification despite a shock win over Scotland.
+
+Tennis
+- Wimbledon 2025: Jannik Sinner defeated Novak Djokovic in straight sets, setting up a final showdown with Carlos Alcaraz. Iga Swiatek reached her first Wimbledon final, facing Amanda Anisimova.
+
+Football
+- Transfer News: Tottenham agreed to a £55 million deal for Mohammed Kudus, while Manchester City reportedly agreed to terms with Morgan Gibbs-White. Chelsea goalkeeper Djordje Petrovic is set for a move to Bournemouth.
+
+Other Sports
+- Badminton: Ayush Shetty won his first BWF World Tour title in the US Open, while Satwik-Chirag made a triumphant return at the Singapore Open.
+- Hockey: Pakistan's hockey teams were cleared to travel to India for the Men's Asia Cup and Junior World Cup despite recent tensions.
+- Chess: Vantika Agrawal stunned ex-world champion Anna Ushenina in the FIDE Women's World Cup, while Magnus Carlsen forced ChatGPT to resign in a chess game without losing a piece ¹ ²..</p>
+      
+    </div>
+  </div>
+
+  <script>
+    function toggleContent(button) {
+      const content = button.nextElementSibling;
+      content.classList.toggle("show");
+
+      // Change button text
+      if (content.classList.contains("show")) {
+        button.textContent = "Show Less";
+      } else {
+        button.textContent = "Learn More";
+      }
+    }
+  </script>
+      </div>
+      </div>
+    <div class="card-5">
+      <img src="images/image 8.jpeg" alt="News 5">
+      <div class="card-content">
+        <h2>Business News Update</h2>
+        <p>Microsoft cut 15,000 jobs and urged 
+          remaining employees to invest in AI skills.</p>
+          <!-- Learn More Button -->
+    <button class="learn-btn" onclick="toggleContent(this)">Learn More</button>
+
+    <!-- Hidden Content -->
+    <div class="learn-content">
+      <p> business news:
+
+Market Updates
+- Sensex and Nifty: Indian equities fluctuated amid global cues and domestic economic data.
+- Gold Prices: Gold prices surged to a record high, driven by safe-haven demand and supply concerns.
+- Bitcoin: The cryptocurrency reached an all-time high above $118,000, fueled by ETF inflows and policy momentum ¹.
+
+Corporate News
+- Adani Group: The conglomerate plans to enter the healthcare sector with 1,000-bed hospitals in Mumbai and Ahmedabad, and announced a ₹1,000 crore non-convertible debenture issuance.
+- Hindustan Unilever: Priya Nair took over as CEO and MD, with the company's shares rising 4% after the announcement.
+- Tata Elxsi: The company's shares dropped 7% after a 21.5% decline in net profit for the June quarter.
+- TCS: The IT giant reported a 6% growth in net profit, with shares declining over 3% after the earnings announcement ² ³.
+
+Economic News
+- GST Collections: Gross GST collections doubled in five years to reach a record ₹22.08 lakh crore in the 2024-25 fiscal year.
+- India's Economy: The country is expected to remain the fastest-growing economy, outpacing G7 nations, according to Morgan Stanley.
+- Trade: The US imposed a 35% tariff on Canadian goods, sparking concerns about a potential trade war ³ ²..</p>
+      
+    </div>
+  </div>
+
+  <script>
+    function toggleContent(button) {
+      const content = button.nextElementSibling;
+      content.classList.toggle("show");
+
+      // Change button text
+      if (content.classList.contains("show")) {
+        button.textContent = "Show Less";
+      } else {
+        button.textContent = "Learn More";
+      }
+    }
+  </script>
+      </div>
+      </div>
+    <div class="card-6">
+      <img src="images/image 7.jpeg" alt="News 6">
+      <div class="card-content">
+        <h2>Cinema News Update</h2>
+        <p>The Tamil film industry is buzzing with excitement as Shankar's upcoming movie 
+          "Velpari" promises to be a global hit.</p>
+          <!-- Learn More Button -->
+    <button class="learn-btn" onclick="toggleContent(this)">Learn More</button>
+
+    <!-- Hidden Content -->
+    <div class="learn-content">
+      <p>Latest Cinema News
+Bollywood Updates
+- Son of Sardaar 2: The trailer of Ajay Devgn's upcoming film is out, promising double the drama and desi punch.
+- Kapil Sharma's Cafe: Kapil Sharma's newly opened eatery in Canada, The Kap's Cafe, issued a statement after a shooting incident, saying they're not giving up.
+- Udaipur Files: The Delhi High Court temporarily halted the release of this film due to fair trial concerns.
+- Alia Bhatt's Former Assistant: Accused of leaking confidential production house data to a foreign entity, an investigation is ongoing.
+- Akshay Kumar: Tested positive for COVID-19 for the third time and will miss Anant Ambani-Radhika Merchant's wedding ¹.
+
+New Releases
+- Aankhon Ki Gustaakhiyan: A romance drama starring Zain Durrani, released on July 11, 2025.
+- Maalik: A thriller starring Rajkummar Rao, Manushi Chhillar, and Huma Qureshi, released on July 11, 2025.
+- Udaipur Files Kanhaiya Lal Tailor Murder: A crime drama based on a true event, released on July 11, 2025.
+- Metro…In Dino: A romance film starring Aditya Roy Kapur and Sara Ali Khan, released on May 30, 2025 ².
+
+Upcoming Movies
+- Sant Tukaram: An upcoming biographical drama starring Subodh Bhave in a unique role.
+- Wimbledon: Gentlemen's Single Final: A sports drama expected to be a game-changer in 2025.
+- Dhadak 2: A romantic drama starring Triptii Dimri, with Karan Johar responding to CBFC cuts.
+- Superman: A superhero film with an intriguing plot twist ³ ⁴..</p>
+      
+    </div>
+  </div>
+
+  <script>
+    function toggleContent(button) {
+      const content = button.nextElementSibling;
+      content.classList.toggle("show");
+
+      // Change button text
+      if (content.classList.contains("show")) {
+        button.textContent = "Show Less";
+      } else {
+        button.textContent = "Learn More";
+      }
+    }
+  </script>
+      </div>
+    </div>
+    <!-- Add more cards as needed -->
+  </main>
+
+  <footer>
+    <p>&copy; 2025 NewsPortal. All rights reserved.</p>
+  </footer>
+</body>
+</html>
